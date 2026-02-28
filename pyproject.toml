@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_thestingr-mcp-ghidra5"
+version = "1.3.0"
+description = "Advanced GPT-5 Powered Ghidra Reverse Engineering MCP Server"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "Proprietary - NOT FOR RESALE"}
+authors = [
+    {name = "TheStingR", email = "github@thestingr.com"}
+]
+keywords = ["mcp", "ghidra", "reverse-engineering", "binary-analysis", "gpt-5"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "License :: Other/Proprietary License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "mcp>=0.1.0",
+    "aiohttp>=3.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=22.0.0",
+    "mypy>=0.950",
+]
+
+[project.scripts]
+iflow-mcp-thestingr-mcp-ghidra5 = "ghidra_gpt5_mcp.ghidra_gpt5_mcp:main"
+
+[project.urls]
+Homepage = "https://github.com/TheStingR/MCP-Ghidra5"
+Repository = "https://github.com/TheStingR/MCP-Ghidra5"
+Issues = "https://github.com/TheStingR/MCP-Ghidra5/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ghidra_gpt5_mcp = ["*.py", "*.sh"]

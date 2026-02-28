@@ -1,0 +1,2 @@
+[console_scripts]
+iflow-mcp-thestingr-mcp-ghidra5 = ghidra_gpt5_mcp.ghidra_gpt5_mcp:main
